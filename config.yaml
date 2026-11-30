@@ -1,7 +1,7 @@
 data:
   date_start: "2014-01-01"
   date_finish: null
-  candle_intervals: 24
+  candle_interval: 24  # Дневные свечи
   tickers:
     - SBER   # Сбербанк
     - GAZP   # Газпром
